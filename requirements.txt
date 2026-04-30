@@ -1,0 +1,11 @@
+fastapi==0.136.1
+uvicorn[standard]==0.46.0
+sqlalchemy==2.0.39
+psycopg2-binary==2.9.12
+pydantic==2.10.3
+pydantic-settings==2.6.1
+python-dotenv==1.1.0
+qdrant-client==1.17.1
+sentence-transformers==5.4.1
+torch==2.11.0
+transformers==5.7.0
